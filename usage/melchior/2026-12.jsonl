@@ -1,0 +1,1 @@
+{"run": 46643822234, "at": "2026-12-01T12:13:26Z", "model_mode": "live", "tasks": [{"id": "staleness-2", "kind": "staleness", "cost_usd": 0.0532124, "turns": 5, "status": "answered"}], "price_failures": []}
