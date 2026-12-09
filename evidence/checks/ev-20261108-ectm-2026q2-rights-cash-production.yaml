@@ -101,16 +101,14 @@ link: ok
 currency: current
 superseded_by: null
 same_source_as: []
-pending_sources:
-- https://www.sec.gov/Archives/edgar/data/1487798/000110465926127056/tm2624512d1_10q.htm
-- https://www.sec.gov/Archives/edgar/data/1487798/000110465926127068/tm2624512d2_8k.htm
+pending_sources: []
 assist_issue: null
 filings_read_on: '2026-11-29'
 filings_listed: []
-next_review: '2027-02-07'
+next_review: '2027-03-09'
 input_commit: 9cf8b679ee24230336ca8490fea83e8874c2da53
 prompt_sha256: c4a7fd588a3661762d0f8435ff02b0f2db248013b11483706ef47693511892d7
 model: claude-opus-5-5
-version: 2
-checked_at: '2026-11-29T03:57:03Z'
-checked_via_run: 46222554402
+version: 3
+checked_at: '2026-12-09T07:57:40Z'
+checked_via_run: 48256283461
