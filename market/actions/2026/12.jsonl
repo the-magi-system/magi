@@ -1,0 +1,3 @@
+{"date": "2026-12-15", "asset": "ive", "kind": "dividend", "amount": 1.249, "currency": "USD", "source": "yahoo", "recorded_at": "2026-12-17T02:58:39Z"}
+{"date": "2026-12-15", "asset": "ivw", "kind": "dividend", "amount": 0.16, "currency": "USD", "source": "yahoo", "recorded_at": "2026-12-17T02:58:39Z"}
+{"date": "2026-12-15", "asset": "iwm", "kind": "dividend", "amount": 1.054, "currency": "USD", "source": "yahoo", "recorded_at": "2026-12-17T02:58:39Z"}
