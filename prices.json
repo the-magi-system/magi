@@ -1,0 +1,86 @@
+{
+  "069500-ks": {
+    "value": 80075.0,
+    "currency": "KRW",
+    "date": "2026-12-18",
+    "source": "yahoo"
+  },
+  "1306-t": {
+    "value": 404.29998779296875,
+    "currency": "JPY",
+    "date": "2026-12-18",
+    "source": "yahoo"
+  },
+  "btc-usd": {
+    "value": 45778.671875,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "ccc": {
+    "value": 7.710000038146973,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "dbc": {
+    "value": 29.170000076293945,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "ectm-us": {
+    "value": 0.4699999988079071,
+    "currency": "USD",
+    "date": "2026-12-17",
+    "source": "yahoo"
+  },
+  "ive": {
+    "value": 232.2899932861328,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "ivw": {
+    "value": 128.3300018310547,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "iwm": {
+    "value": 266.80999755859375,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "jvm": {
+    "value": 27750.0,
+    "currency": "KRW",
+    "date": "2026-12-18",
+    "source": "naver"
+  },
+  "miax": {
+    "value": 38.349998474121094,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "spy": {
+    "value": 727.3900146484375,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "tem": {
+    "value": 67.70999908447266,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  },
+  "xlf": {
+    "value": 54.90999984741211,
+    "currency": "USD",
+    "date": "2026-12-18",
+    "source": "yahoo-5m"
+  }
+}

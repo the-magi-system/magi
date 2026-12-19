@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-19T21:13:58Z",
+  "main_commit": "15a31aa22a87ee42226803c9816a15c9ec2676e0",
+  "protocol_version": "1.15",
+  "valuation_date": "2026-12-18",
+  "benchmark_policy": 2,
+  "counts": {
+    "ideas": 5,
+    "views": 4,
+    "evidence": 30,
+    "agents": 8,
+    "profiles": 6,
+    "methodologies": 6,
+    "open_picks": 0,
+    "reviews": 4,
+    "reports": 10
+  }
+}
