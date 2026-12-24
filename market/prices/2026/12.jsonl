@@ -228,3 +228,17 @@
 {"date": "2026-12-22", "asset": "spy", "close": 728.7000122070312, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-22T21:00:00Z", "recorded_at": "2026-12-23T03:02:54Z"}
 {"date": "2026-12-22", "asset": "tem", "close": 68.2699966430664, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-22T21:00:00Z", "recorded_at": "2026-12-23T03:02:54Z"}
 {"date": "2026-12-22", "asset": "xlf", "close": 55.25, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-22T21:00:00Z", "recorded_at": "2026-12-23T03:02:54Z"}
+{"date": "2026-12-23", "asset": "069500-ks", "close": 80785.0, "currency": "KRW", "source": "yahoo", "as_of": "2026-12-23T00:00:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "1306-t", "close": 409.5, "currency": "JPY", "source": "yahoo", "as_of": "2026-12-23T00:00:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "btc-usd", "close": 47002.859375, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-23T23:55:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "ccc", "close": 7.739999771118164, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-23T21:00:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "dbc", "close": 28.440000534057617, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "ectm-us", "close": 0.44999998807907104, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "ive", "close": 235.1300048828125, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "ivw", "close": 129.36000061035156, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "iwm", "close": 266.7699890136719, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "jvm", "close": 27800.0, "currency": "KRW", "source": "naver", "as_of": "2026-12-23T06:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "miax", "close": 39.630001068115234, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-23T21:00:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "spy", "close": 734.4400024414062, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "tem", "close": 67.18000030517578, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-23T21:00:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
+{"date": "2026-12-23", "asset": "xlf", "close": 55.52000045776367, "currency": "USD", "source": "yahoo", "as_of": "2026-12-23T14:30:00Z", "recorded_at": "2026-12-24T02:59:38Z"}
