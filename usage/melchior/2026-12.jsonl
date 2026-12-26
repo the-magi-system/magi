@@ -23,3 +23,4 @@
 {"run": 51239576209, "at": "2026-12-23T03:39:37Z", "model_mode": "live", "tasks": [], "price_failures": []}
 {"run": 51502645945, "at": "2026-12-24T03:42:44Z", "model_mode": "live", "tasks": [], "price_failures": []}
 {"run": 51716435555, "at": "2026-12-25T03:23:34Z", "model_mode": "live", "tasks": [], "price_failures": []}
+{"run": 51889817251, "at": "2026-12-26T03:23:39Z", "model_mode": "live", "tasks": [{"id": "staleness-2", "kind": "staleness-list", "cost_usd": 0.032917600000000005, "turns": 4, "status": "answered"}], "price_failures": []}

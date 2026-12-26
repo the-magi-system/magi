@@ -68,14 +68,16 @@ currency: current
 superseded_by: null
 same_source_as:
 - ev-20261031-ccc-2026-merger-agreement-8k
-pending_sources: []
+pending_sources:
+- https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/d65401d8k.htm
+- https://www.sec.gov/Archives/edgar/data/1818201/000119312526506866/d65401ddefa14a.htm
 assist_issue: 150
-filings_read_on: '2026-12-03'
+filings_read_on: '2026-12-26'
 filings_listed: []
 next_review: '2027-03-09'
 input_commit: 04207a23adffe5f3b245f68d62110959b1ef62d3
 prompt_sha256: c4a7fd588a3661762d0f8435ff02b0f2db248013b11483706ef47693511892d7
 model: claude-opus-5-5
-version: 5
-checked_at: '2026-12-09T07:57:40Z'
-checked_via_run: 48256283461
+version: 6
+checked_at: '2026-12-26T03:23:39Z'
+checked_via_run: 51889817251
