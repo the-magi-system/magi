@@ -256,3 +256,5 @@
 {"date": "2026-12-24", "asset": "spy", "close": 740.22998046875, "currency": "USD", "source": "yahoo", "as_of": "2026-12-24T14:30:00Z", "recorded_at": "2026-12-25T02:52:44Z"}
 {"date": "2026-12-24", "asset": "tem", "close": 66.56999969482422, "currency": "USD", "source": "yahoo", "as_of": "2026-12-24T14:30:00Z", "recorded_at": "2026-12-25T02:52:44Z"}
 {"date": "2026-12-24", "asset": "xlf", "close": 56.099998474121094, "currency": "USD", "source": "yahoo", "as_of": "2026-12-24T14:30:00Z", "recorded_at": "2026-12-25T02:52:44Z"}
+{"date": "2026-12-25", "asset": "1306-t", "close": 411.20001220703125, "currency": "JPY", "source": "yahoo", "as_of": "2026-12-25T00:00:00Z", "recorded_at": "2026-12-26T02:43:33Z"}
+{"date": "2026-12-25", "asset": "btc-usd", "close": 49860.25, "currency": "USD", "source": "yahoo-5m", "as_of": "2026-12-25T23:55:00Z", "recorded_at": "2026-12-26T02:43:33Z"}
