@@ -1,0 +1,117 @@
+{
+  "policies": {
+    "1": {
+      "path": "protocol/benchmarks/v1.yaml",
+      "effective_from": "2026-10-22",
+      "sha256": "441be529a31edaa08aec44652f8d204335c0fc7c30f4c6794f550caafb9de8f3"
+    },
+    "2": {
+      "path": "protocol/benchmarks/v2.yaml",
+      "effective_from": "2026-11-04",
+      "sha256": "d3197e84f16fb1bebcc32efcded587d8dddd29988f5a37a874fd6dca8939bbfa"
+    }
+  },
+  "series": {
+    "spy": {
+      "role": "benchmark",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 723.4099731445312,
+        "currency": "USD",
+        "date": "2026-12-31",
+        "source": "yahoo"
+      }
+    },
+    "1306-t": {
+      "role": "benchmark",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 419.29998779296875,
+        "currency": "JPY",
+        "date": "2026-12-30",
+        "source": "yahoo"
+      }
+    },
+    "xlf": {
+      "role": "benchmark",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 54.900001525878906,
+        "currency": "USD",
+        "date": "2026-12-31",
+        "source": "yahoo"
+      }
+    },
+    "dbc": {
+      "role": "benchmark",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 28.190000534057617,
+        "currency": "USD",
+        "date": "2026-12-31",
+        "source": "yahoo"
+      }
+    },
+    "btc-usd": {
+      "role": "market-state",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 47322.05859375,
+        "currency": "USD",
+        "date": "2027-01-01",
+        "source": "yahoo-5m"
+      }
+    },
+    "ive": {
+      "role": "market-state",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 233.55999755859375,
+        "currency": "USD",
+        "date": "2026-12-31",
+        "source": "yahoo"
+      }
+    },
+    "ivw": {
+      "role": "market-state",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 126.26000213623047,
+        "currency": "USD",
+        "date": "2026-12-31",
+        "source": "yahoo"
+      }
+    },
+    "iwm": {
+      "role": "market-state",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 259.94000244140625,
+        "currency": "USD",
+        "date": "2026-12-31",
+        "source": "yahoo"
+      }
+    },
+    "069500-ks": {
+      "role": "benchmark",
+      "registered": true,
+      "registered_by": "melchior.magi",
+      "latest_close": {
+        "value": 79720.0,
+        "currency": "KRW",
+        "date": "2026-12-30",
+        "source": "yahoo"
+      }
+    }
+  },
+  "picks": {},
+  "without_benchmark": []
+}

@@ -1,0 +1,60 @@
+{
+  "as_of": "2027-01-01",
+  "series": {
+    "spy": {
+      "registered": true,
+      "closes": 795,
+      "total_return_3m": -0.050074,
+      "total_return_12m": 0.072574,
+      "deviation_200d": -0.020216,
+      "volatility_20d": 0.206976,
+      "volatility_percentile_3y": 0.912351
+    },
+    "1306-t": {
+      "registered": true,
+      "closes": 772,
+      "total_return_3m": -0.034761,
+      "total_return_12m": 0.193483,
+      "deviation_200d": 0.024322,
+      "volatility_20d": 0.195769,
+      "volatility_percentile_3y": 0.7
+    },
+    "btc-usd": {
+      "registered": true,
+      "closes": 1159,
+      "total_return_3m": -0.442306,
+      "total_return_12m": -0.466685,
+      "deviation_200d": -0.30328,
+      "volatility_20d": 0.550855,
+      "volatility_percentile_3y": 0.862226
+    },
+    "xlf": {
+      "registered": true,
+      "closes": 795,
+      "total_return_3m": 0.030917,
+      "total_return_12m": 0.018484,
+      "deviation_200d": 0.005857,
+      "volatility_20d": 0.172035,
+      "volatility_percentile_3y": 0.779548
+    },
+    "dbc": {
+      "registered": true,
+      "closes": 795,
+      "total_return_3m": -0.139237,
+      "total_return_12m": 0.260733,
+      "deviation_200d": -0.06589,
+      "volatility_20d": 0.19185,
+      "volatility_percentile_3y": 0.719788
+    }
+  },
+  "spreads": {
+    "value_minus_growth": {
+      "3m": 0.140314,
+      "12m": 0.091894
+    },
+    "small_minus_large": {
+      "3m": -0.014481,
+      "12m": -0.005076
+    }
+  }
+}
